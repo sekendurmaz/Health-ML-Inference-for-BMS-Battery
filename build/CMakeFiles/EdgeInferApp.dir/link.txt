@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/EdgeInferApp.dir/src/main.cpp.o CMakeFiles/EdgeInferApp.dir/src/SafetyCheck.cpp.o -o EdgeInferApp 
